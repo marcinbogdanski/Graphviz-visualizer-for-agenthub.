@@ -1,0 +1,14 @@
+[project]
+name = "agenthub-rag-visualiser"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+]
+
+# Don't allow non-wheel installs (no copile from source)
+[tool.uv.pip]
+# Alias for --only-binary :all:
+no-build = true
